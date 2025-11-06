@@ -1,5 +1,11 @@
 Welcome to the FinanceApp wiki!
 
+## 👥 Integrantes del Proyecto
+
+- **Kevin Alexis Rivas Bolaños**  
+- **Leidy Tatiana Montoya Villamil**  
+- **Juan Pablo Granja Cuero**
+
 
 <h1 data-start="146" data-end="221"> Proyecto: Sistema Web de Registro de Gastos Diarios</h1>
 <hr data-start="223" data-end="226">
