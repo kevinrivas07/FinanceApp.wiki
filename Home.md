@@ -76,7 +76,7 @@ El objetivo es ofrecer una herramienta digital extremadamente simple que solo pe
 </li>
 </ol>
 <hr data-start="2493" data-end="2496">
-<h2 data-start="2498" data-end="2532"> 5. Historias de usuario (15)</h2>
+<h2 data-start="2498" data-end="2532"> 5. Historias de usuario </h2>
 <ol data-start="2534" data-end="4337">
 <li data-start="2534" data-end="2663">
 <p data-start="2537" data-end="2663">Como usuario, quiero poder ver mi <strong data-start="2571" data-end="2586">Saldo Total</strong> inmediatamente al abrir la aplicación, para saber mi situación financiera.</p>
