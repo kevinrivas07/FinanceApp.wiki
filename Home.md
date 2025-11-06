@@ -125,19 +125,4 @@ El objetivo es ofrecer una herramienta digital extremadamente simple que solo pe
 </li>
 </ol>
 <hr data-start="4339" data-end="4342">
-<h2 data-start="4344" data-end="4401"> 6. y 7. Mockups y Transiciones</h2>
-<p data-start="4403" data-end="4536">Estas 9 vistas se basan en el flujo esencial de la aplicación y sus estados, distribuidas entre 3 integrantes (3 vistas por persona).</p>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-# | Vista | Descripción y Foco del Mockup | Integrante (Ejemplo)
--- | -- | -- | --
-1 | Pantalla de Login | Diseño simple con campos Email/Usuario y Contraseña, y botón "Iniciar Sesión". | Integrante 1
-2 | Pantalla Principal (Estado Vacío) | Muestra solo el Saldo Actual ($0.00) y los dos botones principales ("Gasto" / "Ingreso") en la parte inferior. | Integrante 1
-3 | Pantalla Principal (Lista con Datos) | Muestra el Saldo Actual y la lista de transacciones. Gastos en rojo, Ingresos en verde. | Integrante 1
-4 | Modal/Formulario para REGISTRAR Gasto | Formulario emergente para ingresar el Monto y la Nota/Descripción. (Debe tener campo para la fecha, por defecto la de hoy). | Integrante 2
-5 | Modal/Formulario para REGISTRAR Ingreso | Similar al gasto, pero con foco en el color verde, para ingresar Monto y Nota/Fuente. | Integrante 2
-6 | Modal de Confirmación de Eliminación | Muestra la alerta: “¿Desea eliminar esta transacción de $[Monto] con nota '[Nota]'? Sí / No”. | Integrante 2
-7 | Pantalla de Registro de Usuario | Formulario para crear una nueva cuenta (Usuario, Contraseña, Confirmar Contraseña). | Integrante 3
-8 | Modal/Formulario para Editar Transacción | Formulario para modificar la Nota y el Monto de un registro existente. | Integrante 3
-9 | Vista de Menú Lateral/Configuración | Menú simple (oculto en el lateral) con opciones: "Cerrar Sesión" y "Ayuda (Acerca de)". | Integran
-
 </div></div>
