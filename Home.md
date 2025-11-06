@@ -23,7 +23,7 @@ El objetivo es ofrecer una herramienta digital extremadamente simple que solo pe
 </li>
 </ul>
 <hr data-start="1106" data-end="1109">
-<h2 data-start="1111" data-end="1151"> 3. Requerimientos funcionales (10)</h2>
+<h2 data-start="1111" data-end="1151"> 3. Requerimientos funcionales </h2>
 <ol data-start="1153" data-end="1908">
 <li data-start="1153" data-end="1225">
 <p data-start="1156" data-end="1225">El sistema debe permitir al usuario ingresar un monto de <strong data-start="1213" data-end="1222">gasto</strong>.</p>
@@ -57,7 +57,7 @@ El objetivo es ofrecer una herramienta digital extremadamente simple que solo pe
 </li>
 </ol>
 <hr data-start="1910" data-end="1913">
-<h2 data-start="1915" data-end="1957"> 4. Requerimientos no funcionales (5)</h2>
+<h2 data-start="1915" data-end="1957"> 4. Requerimientos no funcionales </h2>
 <ol data-start="1959" data-end="2491">
 <li data-start="1959" data-end="2064">
 <p data-start="1962" data-end="2064"><strong data-start="1962" data-end="1977">Usabilidad:</strong> La entrada del monto debe ser el elemento más prominente en la pantalla de registro.</p>
