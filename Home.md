@@ -125,7 +125,7 @@ El objetivo es ofrecer una herramienta digital extremadamente simple que solo pe
 </li>
 </ol>
 <hr data-start="4339" data-end="4342">
-<h2 data-start="4344" data-end="4401"> 6. y 7. Mockups y Transiciones (9 Vistas Sencillas)</h2>
+<h2 data-start="4344" data-end="4401"> 6. y 7. Mockups y Transiciones</h2>
 <p data-start="4403" data-end="4536">Estas 9 vistas se basan en el flujo esencial de la aplicación y sus estados, distribuidas entre 3 integrantes (3 vistas por persona).</p>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
 # | Vista | Descripción y Foco del Mockup | Integrante (Ejemplo)
