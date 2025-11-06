@@ -1,6 +1,6 @@
 Welcome to the FinanceApp wiki!
 
-## 👥 Integrantes del Proyecto
+## Integrantes del Proyecto
 
 - **Kevin Alexis Rivas Bolaños**  
 - **Leidy Tatiana Montoya Villamil**  
