@@ -1,13 +1,13 @@
 Welcome to the FinanceApp wiki!
 
 
-<h1 data-start="146" data-end="221">💰 Proyecto: Sistema Web de Registro de Gastos Diarios (Versión Sencilla)</h1>
+<h1 data-start="146" data-end="221"> Proyecto: Sistema Web de Registro de Gastos Diarios (Versión Sencilla)</h1>
 <hr data-start="223" data-end="226">
-<h2 data-start="228" data-end="260">🧩 1. Definición del problema</h2>
+<h2 data-start="228" data-end="260"> 1. Definición del problema</h2>
 <p data-start="261" data-end="540">La gente olvida dónde gasta su dinero diariamente debido a la falta de un sistema de registro accesible y rápido.<br data-start="374" data-end="377">
 El objetivo es ofrecer una herramienta digital extremadamente simple que solo permita <strong data-start="463" data-end="494">registrar ingresos y gastos</strong> para mantener un <strong data-start="512" data-end="539">control de saldo básico</strong>.</p>
 <hr data-start="542" data-end="545">
-<h2 data-start="547" data-end="596">🎯 2. Objetivo general y objetivos específicos</h2>
+<h2 data-start="547" data-end="596"> 2. Objetivo general y objetivos específicos</h2>
 <h3 data-start="598" data-end="622"><strong data-start="602" data-end="622">Objetivo General</strong></h3>
 <p data-start="623" data-end="771">Desarrollar una aplicación móvil que permita a un usuario registrar sus ingresos y gastos diarios de forma instantánea y visualizar su saldo actual.</p>
 <h3 data-start="773" data-end="802"><strong data-start="777" data-end="802">Objetivos Específicos</strong></h3>
@@ -23,7 +23,7 @@ El objetivo es ofrecer una herramienta digital extremadamente simple que solo pe
 </li>
 </ul>
 <hr data-start="1106" data-end="1109">
-<h2 data-start="1111" data-end="1151">⚙️ 3. Requerimientos funcionales (10)</h2>
+<h2 data-start="1111" data-end="1151"> 3. Requerimientos funcionales (10)</h2>
 <ol data-start="1153" data-end="1908">
 <li data-start="1153" data-end="1225">
 <p data-start="1156" data-end="1225">El sistema debe permitir al usuario ingresar un monto de <strong data-start="1213" data-end="1222">gasto</strong>.</p>
@@ -57,7 +57,7 @@ El objetivo es ofrecer una herramienta digital extremadamente simple que solo pe
 </li>
 </ol>
 <hr data-start="1910" data-end="1913">
-<h2 data-start="1915" data-end="1957">🧠 4. Requerimientos no funcionales (5)</h2>
+<h2 data-start="1915" data-end="1957"> 4. Requerimientos no funcionales (5)</h2>
 <ol data-start="1959" data-end="2491">
 <li data-start="1959" data-end="2064">
 <p data-start="1962" data-end="2064"><strong data-start="1962" data-end="1977">Usabilidad:</strong> La entrada del monto debe ser el elemento más prominente en la pantalla de registro.</p>
@@ -76,7 +76,7 @@ El objetivo es ofrecer una herramienta digital extremadamente simple que solo pe
 </li>
 </ol>
 <hr data-start="2493" data-end="2496">
-<h2 data-start="2498" data-end="2532">👤 5. Historias de usuario (15)</h2>
+<h2 data-start="2498" data-end="2532"> 5. Historias de usuario (15)</h2>
 <ol data-start="2534" data-end="4337">
 <li data-start="2534" data-end="2663">
 <p data-start="2537" data-end="2663">Como usuario, quiero poder ver mi <strong data-start="2571" data-end="2586">Saldo Total</strong> inmediatamente al abrir la aplicación, para saber mi situación financiera.</p>
@@ -125,7 +125,7 @@ El objetivo es ofrecer una herramienta digital extremadamente simple que solo pe
 </li>
 </ol>
 <hr data-start="4339" data-end="4342">
-<h2 data-start="4344" data-end="4401">📱 6. y 7. Mockups y Transiciones (9 Vistas Sencillas)</h2>
+<h2 data-start="4344" data-end="4401"> 6. y 7. Mockups y Transiciones (9 Vistas Sencillas)</h2>
 <p data-start="4403" data-end="4536">Estas 9 vistas se basan en el flujo esencial de la aplicación y sus estados, distribuidas entre 3 integrantes (3 vistas por persona).</p>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
 # | Vista | Descripción y Foco del Mockup | Integrante (Ejemplo)
