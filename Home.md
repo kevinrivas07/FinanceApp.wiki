@@ -1,7 +1,7 @@
 Welcome to the FinanceApp wiki!
 
 
-<h1 data-start="146" data-end="221"> Proyecto: Sistema Web de Registro de Gastos Diarios (Versión Sencilla)</h1>
+<h1 data-start="146" data-end="221"> Proyecto: Sistema Web de Registro de Gastos Diarios</h1>
 <hr data-start="223" data-end="226">
 <h2 data-start="228" data-end="260"> 1. Definición del problema</h2>
 <p data-start="261" data-end="540">La gente olvida dónde gasta su dinero diariamente debido a la falta de un sistema de registro accesible y rápido.<br data-start="374" data-end="377">
